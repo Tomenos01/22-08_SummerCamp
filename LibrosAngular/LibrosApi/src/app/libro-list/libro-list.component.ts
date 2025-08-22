@@ -1,5 +1,6 @@
 import { Component, computed, effect, signal } from '@angular/core';
 import { ButtonComponent } from '../shared/button.component';
+import { RouterModule } from '@angular/router';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { LibroService, LibroQuery } from '../services/libro.service';
@@ -8,7 +9,7 @@ import { Libro } from '../models/libro.model';
 @Component({
   selector: 'app-libro-list',
   standalone: true,
-  imports: [CommonModule, FormsModule, ButtonComponent],
+  imports: [CommonModule, FormsModule, ButtonComponent, RouterModule],
   templateUrl: './libro-list.component.html',
   styleUrl: './libro-list.component.css'
 })

@@ -19,12 +19,13 @@ import { Libro } from '../models/libro.model';
       <div class="card-body">
         <h4 class="card-title mb-3">{{ libro.titulo }}</h4>
         <p><strong>ID:</strong> {{ libro.id }}</p>
-  <p><strong>Autor:</strong> {{ libro.autor }}</p>
-  <p><strong>Género:</strong> {{ libro.genero }}</p>
-  <p><strong>Idioma:</strong> {{ libro.idioma || 'No especificado' }}</p>
-  <p><strong>Año de publicación:</strong> {{ libro.anioPublicacion }}</p>
+        <p><strong>Autor:</strong> {{ libro.autor }}</p>
+        <p><strong>Género:</strong> {{ libro.genero }}</p>
+        <p><strong>Idioma:</strong> {{ libro.idioma || 'No especificado' }}</p>
+        <p><strong>Año de publicación:</strong> {{ libro.anioPublicacion }}</p>
         <p><strong>Descripción:</strong></p>
         <p>{{ libro.descripcion }}</p>
+        <a class="btn btn-outline-primary mt-3 w-100" href="/">Volver al listado</a>
       </div>
     </div>
     <div *ngIf="!loading && !libro" class="alert alert-danger text-center my-4">

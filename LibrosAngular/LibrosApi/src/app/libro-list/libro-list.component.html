@@ -58,7 +58,7 @@
     <tbody>
       <tr *ngFor="let libro of libros(); let i = index" [class.table-secondary]="i % 2 === 0">
         <td>
-          <a [href]="'/libro/' + libro.id" target="_blank" class="text-decoration-none fw-bold text-primary">{{ libro.id }}</a>
+          <a [routerLink]="['/libro', libro.id]" class="text-decoration-none fw-bold text-primary">{{ libro.id }}</a>
         </td>
         <td>{{ libro.titulo }}</td>
         <td>{{ libro.autor }}</td>
