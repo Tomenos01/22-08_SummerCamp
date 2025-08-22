@@ -1,0 +1,32 @@
+﻿using Microsoft.EntityFrameworkCore.Migrations;
+
+#nullable disable
+
+namespace ApiLibros.Migrations
+{
+    /// <inheritdoc />
+    public partial class AddIdiomaToLibro : Migration
+    {
+        /// <inheritdoc />
+        protected override void Up(MigrationBuilder migrationBuilder)
+        {
+            migrationBuilder.AddColumn<string>(
+                name: "Idioma",
+                table: "Libros",
+                type: "TEXT",
+                nullable: false,
+                defaultValue: "Español");
+
+            // Actualizar registros existentes con valor vacío a 'Español'
+            migrationBuilder.Sql("UPDATE Libros SET Idioma = 'Español' WHERE Idioma IS NULL OR Idioma = '';;");
+        }
+
+        /// <inheritdoc />
+        protected override void Down(MigrationBuilder migrationBuilder)
+        {
+            migrationBuilder.DropColumn(
+                name: "Idioma",
+                table: "Libros");
+        }
+    }
+}

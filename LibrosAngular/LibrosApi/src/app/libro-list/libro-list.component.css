@@ -1,0 +1,113 @@
+tr:nth-child(odd) td {
+	background: #f3f4f7;
+}
+tr:nth-child(even) td {
+	background: #fff;
+}
+
+body, :host {
+	font-family: 'San Francisco', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+	background: #f5f6fa;
+	color: #222;
+}
+
+.filtros {
+	margin-bottom: 1.5rem;
+	background: #fff;
+	padding: 1.5rem 2rem;
+	border-radius: 16px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+	display: flex;
+	gap: 1rem;
+	align-items: center;
+	justify-content: center;
+}
+
+.filtros input {
+	border: 1px solid #d1d5db;
+	border-radius: 8px;
+	padding: 0.5rem 1rem;
+	font-size: 1rem;
+	background: #f9fafb;
+	transition: border 0.2s;
+}
+.filtros input:focus {
+	border: 1.5px solid #007aff;
+	outline: none;
+}
+.filtros button {
+	background: linear-gradient(90deg, #007aff 60%, #5ac8fa 100%);
+	color: #fff;
+	border: none;
+	border-radius: 8px;
+	padding: 0.5rem 1.5rem;
+	font-size: 1rem;
+	font-weight: 600;
+	box-shadow: 0 2px 6px rgba(0,122,255,0.08);
+	cursor: pointer;
+	transition: background 0.2s, box-shadow 0.2s;
+}
+.filtros button:hover {
+	background: linear-gradient(90deg, #0051a8 60%, #007aff 100%);
+	box-shadow: 0 4px 12px rgba(0,122,255,0.12);
+}
+
+table {
+	width: 100%;
+	border-collapse: separate;
+	border-spacing: 0;
+	background: #fff;
+	border-radius: 16px;
+	box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+	overflow: hidden;
+}
+th, td {
+	padding: 1rem 1.2rem;
+	text-align: left;
+}
+th {
+	background: #f1f2f6;
+	font-weight: 700;
+	color: #555;
+	border-bottom: 1.5px solid #e1e4ea;
+}
+td {
+	border-bottom: 1px solid #f1f2f6;
+}
+tr:last-child td {
+	border-bottom: none;
+}
+
+button {
+	margin: 0 0.5rem;
+	background: linear-gradient(90deg, #e0e0e0 60%, #f5f6fa 100%);
+	color: #222;
+	border: none;
+	border-radius: 8px;
+	padding: 0.4rem 1.2rem;
+	font-size: 1rem;
+	font-weight: 500;
+	box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+	cursor: pointer;
+	transition: background 0.2s, box-shadow 0.2s;
+}
+button:disabled {
+	background: #e5e7eb;
+	color: #aaa;
+	cursor: not-allowed;
+}
+button:not(:disabled):hover {
+	background: linear-gradient(90deg, #d1d5db 60%, #e0e0e0 100%);
+	box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+@media (max-width: 700px) {
+	.filtros {
+		flex-direction: column;
+		align-items: stretch;
+		gap: 0.5rem;
+	}
+	th, td {
+		padding: 0.6rem 0.5rem;
+	}
+}

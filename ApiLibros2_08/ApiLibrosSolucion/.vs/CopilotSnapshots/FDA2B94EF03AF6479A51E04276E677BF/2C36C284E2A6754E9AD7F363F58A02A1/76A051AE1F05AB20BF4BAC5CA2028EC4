@@ -1,0 +1,68 @@
+﻿using ApiLibros.Entities;
+using Microsoft.EntityFrameworkCore;
+
+namespace ApiLibros.Data
+{
+    public static class DbSeeder
+    {
+        public static void Seed(AppDbContext context)
+        {
+            // Borra todos los libros existentes
+            context.Libros.RemoveRange(context.Libros);
+            context.SaveChanges();
+
+            var autores = new[]
+            {
+                "Gabriel García Márquez",
+                "Jane Austen",
+                "George Orwell",
+                "Haruki Murakami",
+                "Isabel Allende"
+            };
+            var generos = new[]
+            {
+                "Realismo",
+                "Novela",
+                "Ciencia ficción",
+                "Romance",
+                "Fantasía"
+            };
+            var idiomas = new[]
+            {
+                Idioma.Español,
+                Idioma.Ingles,
+                Idioma.Aleman
+            };
+            var lorem = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet.";
+            var libros = new List<Libro>();
+            int año = 1980;
+            var random = new Random();
+            // Asignar un género diferente a cada autor de forma aleatoria
+            var autorGenero = new Dictionary<string, string>();
+            var generosDisponibles = generos.ToList();
+            foreach (var autor in autores)
+            {
+                if (generosDisponibles.Count == 0)
+                    generosDisponibles = generos.ToList(); // Reiniciar si se acaban
+                int idx = random.Next(generosDisponibles.Count);
+                autorGenero[autor] = generosDisponibles[idx];
+                generosDisponibles.RemoveAt(idx);
+            }
+            for (int i = 0; i < 50; i++)
+            {
+                var autor = autores[i % autores.Length];
+                libros.Add(new Libro
+                {
+                    Titulo = $"Libro de ejemplo {i + 1}",
+                    Autor = autor,
+                    AñoPublicacion = año + (i % 20),
+                    Genero = autorGenero[autor],
+                    Descripcion = lorem,
+                    Idioma = idiomas[random.Next(idiomas.Length)]
+                });
+            }
+            context.Libros.AddRange(libros);
+            context.SaveChanges();
+        }
+    }
+}

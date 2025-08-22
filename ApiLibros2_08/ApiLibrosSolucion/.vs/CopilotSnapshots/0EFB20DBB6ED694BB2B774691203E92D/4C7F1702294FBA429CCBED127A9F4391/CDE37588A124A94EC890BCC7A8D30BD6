@@ -1,0 +1,24 @@
+﻿using System.Globalization;
+using System.Text;
+
+namespace ApiLibros.Utils
+{
+    public static class StringNormalizer
+    {
+        public static string Normalize(string input)
+        {
+            if (string.IsNullOrEmpty(input)) return string.Empty;
+            var normalized = input.ToLowerInvariant().Normalize(NormalizationForm.FormD);
+            var sb = new StringBuilder();
+            foreach (var c in normalized)
+            {
+                var unicodeCategory = CharUnicodeInfo.GetUnicodeCategory(c);
+                if (unicodeCategory != UnicodeCategory.NonSpacingMark)
+                {
+                    sb.Append(c);
+                }
+            }
+            return sb.ToString().Normalize(NormalizationForm.FormC);
+        }
+    }
+}

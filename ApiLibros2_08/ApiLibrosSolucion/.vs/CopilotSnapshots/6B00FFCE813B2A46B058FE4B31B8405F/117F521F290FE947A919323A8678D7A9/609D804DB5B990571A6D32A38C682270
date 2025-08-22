@@ -1,0 +1,47 @@
+﻿using ApiLibros.Entities;
+using Microsoft.EntityFrameworkCore;
+
+namespace ApiLibros.Data
+{
+    public static class DbSeeder
+    {
+        public static void Seed(AppDbContext context)
+        {
+            if (!context.Libros.Any())
+            {
+                var autores = new[]
+                {
+                    "Gabriel García Márquez",
+                    "Jane Austen",
+                    "George Orwell",
+                    "Haruki Murakami",
+                    "Isabel Allende"
+                };
+                var generos = new[]
+                {
+                    "Realismo",
+                    "Novela",
+                    "Ciencia ficción",
+                    "Romance",
+                    "Fantasía"
+                };
+                var lorem = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet.";
+                var libros = new List<Libro>();
+                int año = 1980;
+                for (int i = 0; i < 25; i++)
+                {
+                    libros.Add(new Libro
+                    {
+                        Titulo = $"Libro de ejemplo {i + 1}",
+                        Autor = autores[i % autores.Length],
+                        AñoPublicacion = año + (i % 20),
+                        Genero = generos[i % generos.Length],
+                        Descripcion = lorem
+                    });
+                }
+                context.Libros.AddRange(libros);
+                context.SaveChanges();
+            }
+        }
+    }
+}

@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|c:\\w\\apilibros2_08\\apilibrossolucion\\apilibros\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|solutionrelative:apilibros\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|c:\\w\\apilibros2_08\\apilibrossolucion\\apilibros\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|solutionrelative:apilibros\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|c:\\w\\apilibros2_08\\apilibrossolucion\\apilibros\\dtos\\librodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|solutionrelative:apilibros\\dtos\\librodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|c:\\w\\apilibros2_08\\apilibrossolucion\\apilibros\\entities\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|solutionrelative:apilibros\\entities\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|c:\\w\\apilibros2_08\\apilibrossolucion\\apilibros\\controllers\\librocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|solutionrelative:apilibros\\controllers\\librocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|c:\\w\\apilibros2_08\\apilibrossolucion\\apilibros\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|solutionrelative:apilibros\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|c:\\w\\apilibros2_08\\apilibrossolucion\\apilibros\\repositories\\librorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|solutionrelative:apilibros\\repositories\\librorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|c:\\w\\apilibros2_08\\apilibrossolucion\\apilibros\\services\\ilibroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|solutionrelative:apilibros\\services\\ilibroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|c:\\w\\apilibros2_08\\apilibrossolucion\\apilibros\\services\\libroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|solutionrelative:apilibros\\services\\libroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|c:\\w\\apilibros2_08\\apilibrossolucion\\apilibros\\repositories\\ilibrorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|solutionrelative:apilibros\\repositories\\ilibrorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|c:\\w\\apilibros2_08\\apilibrossolucion\\apilibros\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3379C5A7-66E5-409A-98A1-72EB9AF01ABC}|ApiLibros\\ApiLibros.csproj|solutionrelative:apilibros\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\Program.cs",
+              "RelativeDocumentMoniker": "ApiLibros\\Program.cs",
+              "ToolTip": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\Program.cs",
+              "RelativeToolTip": "ApiLibros\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:58:26.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "ApiLibros\\Data\\DbSeeder.cs",
+              "ToolTip": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\Data\\DbSeeder.cs",
+              "RelativeToolTip": "ApiLibros\\Data\\DbSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:49:29.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LibroController.cs",
+              "DocumentMoniker": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\Controllers\\LibroController.cs",
+              "RelativeDocumentMoniker": "ApiLibros\\Controllers\\LibroController.cs",
+              "ToolTip": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\Controllers\\LibroController.cs",
+              "RelativeToolTip": "ApiLibros\\Controllers\\LibroController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:47:33.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ILibroRepository.cs",
+              "DocumentMoniker": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\Repositories\\ILibroRepository.cs",
+              "RelativeDocumentMoniker": "ApiLibros\\Repositories\\ILibroRepository.cs",
+              "ToolTip": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\Repositories\\ILibroRepository.cs",
+              "RelativeToolTip": "ApiLibros\\Repositories\\ILibroRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:46:43.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LibroService.cs",
+              "DocumentMoniker": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\Services\\LibroService.cs",
+              "RelativeDocumentMoniker": "ApiLibros\\Services\\LibroService.cs",
+              "ToolTip": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\Services\\LibroService.cs",
+              "RelativeToolTip": "ApiLibros\\Services\\LibroService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:46:43.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LibroRepository.cs",
+              "DocumentMoniker": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\Repositories\\LibroRepository.cs",
+              "RelativeDocumentMoniker": "ApiLibros\\Repositories\\LibroRepository.cs",
+              "ToolTip": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\Repositories\\LibroRepository.cs",
+              "RelativeToolTip": "ApiLibros\\Repositories\\LibroRepository.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAgwDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:46:43.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ILibroService.cs",
+              "DocumentMoniker": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\Services\\ILibroService.cs",
+              "RelativeDocumentMoniker": "ApiLibros\\Services\\ILibroService.cs",
+              "ToolTip": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\Services\\ILibroService.cs",
+              "RelativeToolTip": "ApiLibros\\Services\\ILibroService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:46:43.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiLibros\\appsettings.json",
+              "ToolTip": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\appsettings.json",
+              "RelativeToolTip": "ApiLibros\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-22T07:43:57.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ApiLibros\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ApiLibros\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAMBdwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:43:08.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LibroDto.cs",
+              "DocumentMoniker": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\Dtos\\LibroDto.cs",
+              "RelativeDocumentMoniker": "ApiLibros\\Dtos\\LibroDto.cs",
+              "ToolTip": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\Dtos\\LibroDto.cs",
+              "RelativeToolTip": "ApiLibros\\Dtos\\LibroDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:41:45.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Libro.cs",
+              "DocumentMoniker": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\Entities\\Libro.cs",
+              "RelativeDocumentMoniker": "ApiLibros\\Entities\\Libro.cs",
+              "ToolTip": "C:\\w\\ApiLibros2_08\\ApiLibrosSolucion\\ApiLibros\\Entities\\Libro.cs",
+              "RelativeToolTip": "ApiLibros\\Entities\\Libro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:40:22.798Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

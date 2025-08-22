@@ -1,0 +1,79 @@
+<div class="container my-4">
+  <h2 class="text-center mb-4 display-6 fw-bold text-primary">Lista de Libros</h2>
+  <form (ngSubmit)="onFilterChange()" #filtroForm="ngForm" class="row justify-content-center align-items-end g-3">
+    <div class="col-md-2">
+      <label for="idInput" class="form-label">ID</label>
+  <input id="idInput" type="number" class="form-control" placeholder="ID" [(ngModel)]="query().id" name="id" min="1" step="1" />
+    </div>
+    <div class="col-md-3">
+      <label for="generoInput" class="form-label">Género</label>
+      <select id="generoInput" class="form-select" [(ngModel)]="query().genero" name="genero">
+        <option value="">Todos</option>
+        <option value="Fantasía">Fantasía</option>
+        <option value="Realismo">Realismo</option>
+        <option value="Novela">Novela</option>
+        <option value="Romance">Romance</option>
+        <option value="Ciencia ficción">Ciencia ficción</option>
+      </select>
+    </div>
+    <div class="col-md-3">
+      <label for="autorInput" class="form-label">Autor</label>
+      <select id="autorInput" class="form-select" [(ngModel)]="query().autor" name="autor">
+        <option value="">Todos</option>
+        <option value="Gabriel García Márquez">Gabriel García Márquez</option>
+        <option value="Jane Austen">Jane Austen</option>
+        <option value="George Orwell">George Orwell</option>
+        <option value="Haruki Murakami">Haruki Murakami</option>
+        <option value="Isabel Allende">Isabel Allende</option>
+      </select>
+    </div>
+    <div class="col-md-3 d-flex align-items-end gap-2">
+      <app-button type="submit" variant="primary" [block]="true" [disabled]="loading() || (!query().id && !query().genero && !query().autor)">
+        Filtrar
+      </app-button>
+      <app-button type="button" variant="secondary" [block]="true" (click)="onClearFilter()" [disabled]="loading() || (!query().id && !query().genero && !query().autor)">
+        Limpiar
+      </app-button>
+    </div>
+  </form>
+</div>
+
+<div *ngIf="loading()" class="text-center my-3">
+  <div class="spinner-border text-primary" role="status">
+    <span class="visually-hidden">Cargando...</span>
+  </div>
+</div>
+
+<div class="container">
+  <table *ngIf="!loading() && libros().length" class="table table-hover table-bordered align-middle rounded-3 overflow-hidden">
+    <thead class="table-light">
+      <tr>
+        <th>ID</th>
+        <th>Título</th>
+        <th>Autor</th>
+        <th>Género</th>
+        <th>Año</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let libro of libros(); let i = index" [class.table-secondary]="i % 2 === 0">
+        <td>
+          <a [href]="'/libro/' + libro.id" target="_blank" class="text-decoration-none fw-bold text-primary">{{ libro.id }}</a>
+        </td>
+        <td>{{ libro.titulo }}</td>
+        <td>{{ libro.autor }}</td>
+        <td>{{ libro.genero }}</td>
+        <td>{{ libro.anioPublicacion }}</td>
+      </tr>
+    </tbody>
+  </table>
+  <div *ngIf="!loading() && !libros().length" class="alert alert-warning text-center my-4">
+    No se encontraron libros con los filtros seleccionados.
+  </div>
+</div>
+
+<div *ngIf="!loading() && total() > (query().pageSize ?? 10)" class="d-flex justify-content-center align-items-center my-4 gap-2">
+  <app-button (click)="onPageChange((query().page ?? 1) - 1)" [disabled]="(query().page ?? 1) === 1" variant="outline-secondary">Anterior</app-button>
+  <span class="mx-2">Página {{ query().page ?? 1 }} de {{ Math.ceil(total() / (query().pageSize ?? 10)) }}</span>
+  <app-button (click)="onPageChange((query().page ?? 1) + 1)" [disabled]="((query().page ?? 1) * (query().pageSize ?? 10)) >= total()" variant="outline-secondary">Siguiente</app-button>
+</div>
